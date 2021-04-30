@@ -1,5 +1,5 @@
 <p align="center">
-<img width="941" alt="Снимок экрана 2021-04-30 в 13 36 24" src="https://user-images.githubusercontent.com/71693183/116684025-1158ac80-a9b9-11eb-97bc-072f8fb5b025.png">
+<img width="1351" alt="Снимок экрана 2021-04-30 в 20 50 03" src="https://user-images.githubusercontent.com/71693183/116734102-a7122d00-a9f5-11eb-9250-68963f77e2d6.png">
 </p>
 
 # Поля
@@ -28,3 +28,6 @@
 <p align="center">
 <img width="482" alt="Снимок экрана 2021-04-30 в 14 28 52" src="https://user-images.githubusercontent.com/71693183/116689157-66e48780-a9c0-11eb-83d2-123dcdd50753.png">
 </p>
+
+# Настройки 
+В настройках можно указать стандартный размер программы (количество команд при открытии нового окна)
