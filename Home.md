@@ -1,7 +1,7 @@
 # BaseComputer UI
 
 <p align="center">
-<img width="1351" alt="Снимок экрана 2021-04-30 в 20 50 03" src="https://user-images.githubusercontent.com/71693183/116734102-a7122d00-a9f5-11eb-9250-68963f77e2d6.png">
+<img width="1351" alt="Снимок экрана 2021-04-30 в 22 19 13" src="https://user-images.githubusercontent.com/71693183/116743835-29085300-aa02-11eb-8522-3df766617000.png">
 </p>
 
 # Поля
